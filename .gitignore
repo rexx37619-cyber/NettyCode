@@ -1,0 +1,55 @@
+node_modules/
+out/
+dist/
+release/
+*.log
+.DS_Store
+Thumbs.db
+.env
+.env.*
+tests/visual/captures/*.png
+!tests/visual/captures/.gitkeep
+coverage/
+*.tsbuildinfo
+tests/visual/captures/*
+!tests/visual/captures/.gitkeep
+
+# OAuth / Google Cloud credentials — never commit these
+client_secret*.json
+oauth-client*.json
+*credentials*.json
+.env.local
+.env.*.local
+
+# Local account workspaces, backups and auth state (userData / dev fixtures)
+accounts/
+accounts-backups/
+google-auth.json
+vault.json
+safe-storage*.json
+sync-state.json
+sync-settings.json
+*.sqlite*
+*.corrupt-*
+logs/
+diagnostic.log
+
+# Test tokens / fixtures that may hold dummy secrets
+tests/**/tokens*.json
+tests/**/.tokens/
+*.tokens.json
+test-tokens.json
+
+# Additional local databases / backups
+*.db
+*.bak
+
+# Local-only private workspace sources, internal docs and private launcher.
+# These stay on disk for local private builds but are never published.
+src/main/private-workspace/catalog.private.ts
+src/main/private-workspace/real.ts
+src/renderer/src/features/private-workspace/PrivateWorkspace.tsx
+tests/unit/private-catalog.test.ts
+scripts/launch-netty-code.local.vbs
+scripts/*.local.vbs
+docs/evidence/

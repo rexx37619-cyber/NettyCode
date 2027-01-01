@@ -1,0 +1,48 @@
+appId: com.nettycode.desktop
+productName: Netty Code
+copyright: Copyright © 2026 Netty Code
+
+directories:
+  output: release
+  buildResources: build
+
+files:
+  - out/**/*
+  - package.json
+  - "!out/**/*.map"
+  - "!tests/**"
+  - "!docs/**"
+  - "!src/**"
+  - "!scripts/**"
+  - "!assets/**"
+
+# node-pty ships native .node modules and ConPTY/winpty helper executables that
+# cannot be loaded from inside app.asar. electron-builder unpacks them next to
+# app.asar.unpacked so Electron's patched fs can resolve them at runtime.
+asarUnpack:
+  - "**/node_modules/node-pty/**"
+  - "**/*.node"
+
+npmRebuild: false
+
+win:
+  icon: build/icons/icon.ico
+  target:
+    - nsis
+
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  artifactName: NettyCode-Setup-${version}.${ext}
+
+mac:
+  icon: build/icons/icon.png
+  category: public.app-category.developer-tools
+  target:
+    - dmg
+
+linux:
+  icon: build/icons/icon.png
+  category: Development
+  target:
+    - AppImage

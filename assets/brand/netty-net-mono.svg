@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none">
+  <g stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M45 44C80 27 176 27 211 44M212 45C229 80 229 176 212 211M211 212C176 229 80 229 45 212M44 211C27 176 27 80 44 45" stroke-width="16"/>
+    <path d="M50 50L206 206M206 50L50 206M50 128L128 50L206 128L128 206L50 128Z" stroke-width="10"/>
+    <path d="M103 109L84 128L103 147M153 109L172 128L153 147M141 96L115 160" stroke-width="16"/>
+  </g>
+  <g fill="var(--eyelet-fill, #2A1A13)" stroke="currentColor" stroke-width="11">
+    <circle cx="44" cy="44" r="18"/>
+    <circle cx="212" cy="44" r="18"/>
+    <circle cx="44" cy="212" r="18"/>
+    <circle cx="212" cy="212" r="18"/>
+  </g>
+</svg>
